@@ -11,4 +11,4 @@ FP&A at Apollo GraphQL. Former PwC assurance. I build finance tools in Python fo
 
 **Stack:** Python, a Bitcoin full node on a Mac mini, Base.
 
-**Interests:** Bitcoin mining, tax and FP&A automation, agent payments (x402), land and energy.
+**Interests:** Bitcoin mining, tax and FP&A automation, agent payments (x402).
